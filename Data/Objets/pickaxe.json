@@ -2,8 +2,17 @@
     "id": "pickaxe",
     "name": "Pickaxe",
     "type": {
-        "cuivre": 5,
-        "fer": 10,
-        "diamant": 20 
+        "cuivre": {
+            "degats": 5,
+            "durability": 100
+        },
+        "fer": {
+            "degats": 10,
+            "durability": 125
+        },
+        "diamant": {
+            "degats": 20,
+            "durability": 150
+        }
     }
 }
