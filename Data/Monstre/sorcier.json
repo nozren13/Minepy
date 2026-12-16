@@ -1,0 +1,10 @@
+{
+    "id": "sorcier",
+    "name": "Sorcier",
+    "pv": 150,
+    "attacke": {
+        "fire" : 50,
+        "potion_degats" : 35
+    },
+    "nombre_attacke": 5
+}

@@ -1,0 +1,7 @@
+{
+    "id": "golem",
+    "name": "Golem",
+    "pv": 100,
+    "attacke": 25,
+    "nombre_attacke": 0
+}

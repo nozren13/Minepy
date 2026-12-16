@@ -20,17 +20,23 @@ Tout ça que dans le terminal, mais a voir si j'ajouterais pas un peu de graphiq
 
 1. Clone le dépot :
 
-``` git clone https://github.com/nozren13/Minepy.git ```
+```bash 
+git clone https://github.com/nozren13/Minepy.git
+```
 
 2. Déplacer dans le fichier :
 
-``` cd Minpy ```
+```bash 
+cd Minpy 
+```
 
 ## Utilisation
 
 Pour éxécuter le programme pour devait lancer cette commande : 
 
-``` python main.py ```
+``` bash
+python main.py 
+```
 
 ## Amélioration futures 
 

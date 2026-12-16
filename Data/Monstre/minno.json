@@ -1,0 +1,10 @@
+{
+    "id": "minno",
+    "name": "Minno",
+    "pv": 300,
+    "attacke": {
+        "coup_poing" : 75,
+        "boule_charger" : 150
+    },
+    "nombre_attacke": 0
+}

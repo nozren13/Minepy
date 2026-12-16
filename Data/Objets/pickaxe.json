@@ -1,0 +1,9 @@
+{
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "type": {
+        "cuivre": 5,
+        "fer": 10,
+        "diamant": 20 
+    }
+}
